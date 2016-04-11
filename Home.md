@@ -17,14 +17,14 @@ Durch Verknüpfung der Daten mit entsprechendem Filter wird das gewünschte Erge
 ## Muss-Kriterien
 * Ampel
 * Filterbedingungen
-* * bio
-* * laktosefrei
-* * glutenfrei
-* * vegan
-* * vegetarisch
-* * Fair Trade
-* * diätisch
-* * Herkunftsland
+ * bio
+ * laktosefrei
+ * glutenfrei
+ * vegan
+ * vegetarisch
+ * Fair Trade
+ * diätisch
+ * Herkunftsland
 
 ## Wunsch-Kriterien
 * Produktinformationen
