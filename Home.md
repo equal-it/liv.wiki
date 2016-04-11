@@ -13,10 +13,11 @@ Durch Verknüpfung der Daten mit entsprechendem Filter wird das gewünschte Erge
 * stell den Filter ein
 * scann den Barcode
 * bekomm in einer Ampel dargestellt ob das Produkt den Filterbedingungen entspricht
+
 ## Muss-Kriterien
 Ampel
 Filterbedingungen
-b* io
+* bio
 * laktosefrei
 * glutenfrei
 * vegan
@@ -24,12 +25,15 @@ b* io
 * Fair Trade
 * diätisch
 * Herkunftsland
+
 ## Wunsch-Kriterien
 * Produktinformationen
 * Nährwertangaben
 * Möglichkeit Fehler zu melden
+
 ## Abgrenzungskriterien
 * soll nicht darstellen was andere darstellen ;)
+
 ## Umsetzung
 * Codename One als Crosscompile IDE
 * API laktonaut.de enthält nur Angaben zu Laktose
