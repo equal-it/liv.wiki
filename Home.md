@@ -1,5 +1,6 @@
 # Start-Up-Idee
-**Liv – Lebensmittelinhaltverifizierer **	
+**Liv – Lebensmittelinhaltverifizierer**
+
 Eine Smartphone-App, die ausgewählte, unerwünschte Inhaltsstoffe von Lebensmitteln anhand eines Barcode-Scans durch Darstellung einer Ampel auf einen Blick erkennbar macht.
 Dabei sollen verschiedene Filterbedingungen individuell vom Kunden eingestellt werden können.
 Wenn der Barcode eines Produkts z.B. im Supermarkt (Lebensmittel) per App gescannt wird, soll auf einen Blick erkenntlich werden, ob das Produkt den eigenen Filterkriterien entspricht oder nicht.
