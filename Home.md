@@ -15,16 +15,16 @@ Durch Verknüpfung der Daten mit entsprechendem Filter wird das gewünschte Erge
 * bekomm in einer Ampel dargestellt ob das Produkt den Filterbedingungen entspricht
 
 ## Muss-Kriterien
-Ampel
-Filterbedingungen
-* bio
-* laktosefrei
-* glutenfrei
-* vegan
-* vegetarisch
-* Fair Trade
-* diätisch
-* Herkunftsland
+* Ampel
+* Filterbedingungen
+* * bio
+* * laktosefrei
+* * glutenfrei
+* * vegan
+* * vegetarisch
+* * Fair Trade
+* * diätisch
+* * Herkunftsland
 
 ## Wunsch-Kriterien
 * Produktinformationen
