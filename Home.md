@@ -37,6 +37,5 @@ Filterbedingungen
 ## Umsetzung
 * Codename One als Crosscompile IDE
 * API laktonaut.de enthält nur Angaben zu Laktose
-
-
+* API für Datenbank: http://opengtindb.org
 
