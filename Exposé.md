@@ -1,11 +1,11 @@
 # Aufgabenbeschreibung (1 Seite)
 
 # Fahrplan / Teilschritte
-* Analyse
-* Definition
-* Entwurf
-* Implementierung
-* Abnahme / Einführung
+1. Analyse
+2. Definition
+3. Entwurf
+4. Implementierung
+5. Abnahme / Einführung
 
 # Architektur(bild!)
 
