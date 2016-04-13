@@ -18,6 +18,7 @@
 
 * Zusammensetzung des Programms, Hierarchie, etc.
 * Entwurf der Systemkomponenten
+* Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm, 
 
 **Implementierung**
 
@@ -28,6 +29,8 @@
 
 * Übergabe der App
 * Übergabe der Dokumentation
+
+_Zeitaufwendungen gemeinsam am Freitag, 15.04.2016 definieren_
 
 # Architektur(Bild!)
 
