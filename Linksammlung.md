@@ -7,3 +7,6 @@
 
 ## EAN-Infos
 * https://de.wikipedia.org/wiki/European_Article_Number
+
+## Schnellanleitung Git
+* https://rogerdudler.github.io/git-guide/index.de.html
