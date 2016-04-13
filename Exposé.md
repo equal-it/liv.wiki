@@ -3,7 +3,7 @@
 # Fahrplan / Teilschritte
  (avo/mma)
 
-1. Analyse:
+**Analyse**
  
 * Akteure und Anwendungsfälle (Use-Case Diagramm), 
 * Requirements (Epics, Beschreibung, Grad der Verbindlichkeit und Priorität)
