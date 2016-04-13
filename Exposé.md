@@ -11,13 +11,13 @@
 
 * Requirements (Epics, Beschreibung, Grad der Verbindlichkeit und Priorität)
 * funktionale und nicht funktionale Anforderungen
-* Benutzeroberfläche (Mock-up)
 * Datenmodell
 
 **Entwurf**
 
 * Zusammensetzung des Programms, Hierarchie, etc.
 * Entwurf der Systemkomponenten
+* Benutzeroberfläche (Mock-up)
 * Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm, 
 
 **Implementierung**
