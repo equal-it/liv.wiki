@@ -29,11 +29,9 @@ Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit de
 Bei der erstmaligen Verwendung von "LIV" wird der Anwender oder die Anwenderin direkt in die Einstellungen geführt, wo xx Kriterien für die künftige Filterung ausgewählt werden können. Die App ist damit eingerichtet und startklar.
 Über die Kamera kann der Barcode des Produktes gescannt werden. Ein Abgleich der zuvor gewählten Filterkriterien ergibt das Ergebnis für die darauffolgende Anzeige:
 
-"rot": Das Produkt enthält einen der zuvor ausgewählten Inhaltsstoffe
-
-"gelb": Das Produkt ist noch nicht in der Datenbank enthalten bzw. die Angaben sind unvollständig
-
-"grün": Das Produkt enthält keinen der zuvor ausgewählten Inhaltsstoffe
+- "rot": Das Produkt enthält einen der zuvor ausgewählten Inhaltsstoffe
+- "gelb": Das Produkt ist noch nicht in der Datenbank enthalten bzw. die Angaben sind unvollständig
+- "grün": Das Produkt enthält keinen der zuvor ausgewählten Inhaltsstoffe
 
 
 In der Ansicht der Ampelanzeige gibt es folgende Optionen:
