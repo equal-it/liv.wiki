@@ -10,7 +10,7 @@ Durch Verknüpfung der Daten mit entsprechendem Filter wird das gewünschte Erge
 
 
 Weitere Version der Beschreibung... :P (AMA)
-LIV - Lebensmittelinhaltverifizierer
+**LIV - Lebensmittelinhaltverifizierer**
 
 Kurzbeschreibung:
 Eine Smartphone-App, die ausgewählte, unerwünschte Inhaltsstoffe von Lebensmitteln anhand eines Barcode-Scans durch Darstellung einer Ampel auf einen Blick erkennbar macht.
