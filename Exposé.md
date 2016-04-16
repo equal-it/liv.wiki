@@ -15,9 +15,27 @@ Die Projektleitung obliegt Frau Martus.
 | Felix Wyrwal     | [felix@slack](https://beuthswtprojekt.slack.com/messages/@felixwyrwal)     | felix@equal-IT.de   |
 | Kevin Prause     | [kevin@slack](https://beuthswtprojekt.slack.com/messages/@kevin)     | kevin@equal-IT.de   |
 
-### Projektkommunikation  
-Als primäre Kommunikationsmittel während der Projektphase werden das Telefon, E-Mail sowie das Projektmanagementtool Jira festgelegt.
-Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird den Dozenten Herrn xx und Frau xy ein Zugang zum Projektmanagementtool Jira eingerichtet und zugesandt, in dem grundlegende, inhaltliche und organisatorische Prozesse nachvollzogen werden können.
+### Projektkommunikation/ Projektmanagement  
+Als primäre Kommunikationsmittel während der Projektphase werden die nachfolgenden Tools/ Frameworks festgelegt.  
+   
+**JIRA**  
+Das Projekt wird in Sprints organisiert, die vom Team nach erfolgter Aufwandsschätzung.....  
+Dient dem Überblick über die laufenden, sowie ausstehenden Arbeiten, ...., Statusberichten.....  
+
+**SLACK**  
+Zur schnellen Kommunikation projektintern, sowie der Kommunikation mit den Dozenten,  
+  
+**GITHUB**  
+Hauptsächlich Code....  
+  
+**GITHUB WIKI**  
+zur laufenden Dokumentation der....
+
+_Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird den Dozenten Herrn xx und Frau xy ein Zugang zum Projektmanagementtool Jira eingerichtet und zugesandt, in dem grundlegende, inhaltliche und organisatorische Prozesse nachvollzogen werden können._  
+
+  
+
+
 
 ## Projektziel
 **Kurzbeschreibung**  
