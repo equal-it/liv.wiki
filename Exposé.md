@@ -131,22 +131,17 @@ xyz
 
 ## Meilensteinplanung  
   
-| Epic               | Story/ Aufgabe                                                                                            | Ergebnis                               |
-|--------------------|-----------------------------------------------------------------------------------------------------------|----------------------------------------|
-| Analyse/ Recherche | Beschreiben des Projektziels                                                                              | Exposee                                |
-|                    | Recherche technische Umsetzungsmöglichkeiten                                                              | IDE Webservice Mock-Up - Tool          |
-|                    | Vorentwurf Design                                                                                         |                                        |
-|                    | Zusammentragen der Ergebnisse                                                                             | Konzept                                |
-|                    |                                                                                                           |                                        |
-| Design             | KlickDummy / Wireframe/ MockUp                                                                            | Umzusetzendes GUI                      |
-|                    |                                                                                                           |                                        |
-| Implementierung    |                                                                                                           | lauffähige App                         |
-|                    |                                                                                                           |                                        |
-| Test/ Abnahme      | Test der lauffähigen Komponentedurch unterschiedliche (Test-) Nutzer, (auf unterschiedlichen Plattformen) |                                        |
-|                    | Einreichen zur Abnahme durch die Dozenten                                                                 | Abnahme/ Anpassungs-/ Änderungswünsche |
-|                    | Anpassen eventueller Änderungswünsche                                                                     | Abnahmereifes Produkt                  |
-|                    |                                                                                                           |                                        |
-| Dokumentation      | Überarbeitung der laufenden Doku/ Erstellen der Doku                                                      | Übergabedokumentation                  |
+| Epic            	| Story/ Aufgabe                                                                                                                                                                                            	| Ergebnis              	|
+|-----------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------------------	|
+| Analyse         	| Beschreiben des Projektziels,   Recherche technische Umsetzungsmöglichkeiten                                                                                                                              	| Exposé      Konzept   	|
+| Design          	| Mock-Up erstellen                                                                                                                                                                                         	| Umzusetzendes GUI     	|
+| Implementierung 	|                                                                                                                                                                                                           	| lauffähige App        	|
+| Test/ Abnahme   	| Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen), Einreichen zur Abnahme durch die Dozenten, Anpassen eventueller Änderungswünsche 	| Abnahmereifes Produkt 	|
+| Dokumentation   	| Überarbeitung der laufenden Doku/ Erstellen der Doku                                                                                                                                                      	| Übergabedokumentation 	|
+ 
+
+
+
 
   
   
