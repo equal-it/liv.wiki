@@ -133,7 +133,7 @@ xyz
   
 | Epic            	| Story/ Aufgabe                                                                                                                                                                                            	| Ergebnis              	|
 |-----------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------------------	|
-| Analyse         	| Beschreiben des Projektziels,   Recherche technische Umsetzungsmöglichkeiten                                                                                                                              	| Exposé      Konzept   	|
+| Analyse         	| Beschreiben des Projektziels,   Recherche technische Umsetzungsmöglichkeiten                                                                                                                              	| Exposé, Konzept   	|
 | Design          	| Mock-Up erstellen                                                                                                                                                                                         	| Umzusetzendes GUI     	|
 | Implementierung 	|                                                                                                                                                                                                           	| lauffähige App        	|
 | Test/ Abnahme   	| Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen), Einreichen zur Abnahme durch die Dozenten, Anpassen eventueller Änderungswünsche 	| Abnahmereifes Produkt 	|
