@@ -66,13 +66,16 @@ Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit
 ### Muss-Kriterien
 
 **Filter-Inhaltsstoffe**  
-Die nachfolgend benannten Filterkriterien sollen individuell vom Nutzer auswählbar sein.  
+Der Nutzer/ die Nutzerin erhält die Möglichkeit einen Filter für die von ihm/ ihr individuell zu überprüfenden Inhaltsstoffe auszuwählen.  
+Folgende Filterkriterien kommen dafür in Frage: 
 * **laktosefrei**
-* glutenfrei
-* bio
-* vegan
-* vegetarisch
-* diätisch  
+* _glutenfrei_  
+* _bio_  
+* _vegan_  
+* _vegetarisch_  
+* _diätisch_  
+ 
+(Ziel dieses Projektes ist in erster Linie der Abgleich des Kriteriums **laktosefrei**. Alle weiteren werden bei freien Kapazitäten ...)  
   
 **Barcode-Scanner**  
 Über die Kamera des Smartphones kann der Barcode des Produktes/ der Produkte gescannt werden.
@@ -80,10 +83,11 @@ Die nachfolgend benannten Filterkriterien sollen individuell vom Nutzer auswähl
 **Ampelvisualisierung**  
 Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den zuvor definierten Filterkriterien hat als Ergebnis die folgende visualisierte Anzeige:
 
-"rot":    Das Produkt enthält einen der zuvor ausgewählten Inhaltsstoffe  
-"gelb":   Das Produkt ist noch nicht in der Datenbank enthalten bzw. die Angaben sind unvollständig  
-"grün":   Das Produkt enthält keinen der zuvor ausgewählten Inhaltsstoffe  
- 
+| Ampelfarbe | Bedeutung                                                                                  |
+|------------|--------------------------------------------------------------------------------------------|
+| rot        | Das Produkt enthält einen der zuvor ausgewählten Inhaltsstoffe.                            |
+| gelb       | Das Produkt ist noch nicht in der Datenbank enthalten bzw. die Angaben sind unvollständig. |
+| grün       | Das Produkt enthält keinen der zuvor ausgewählten Inhaltsstoffe                            |
   
 ### Wunsch-Kriterien  
 
