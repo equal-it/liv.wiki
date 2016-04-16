@@ -98,6 +98,57 @@ Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den
 * Möglichkeit Fehler zu melden
 
 
+## Solution
+
+**Webservice/ API/ Barcode**  
+Über den/ diverse Webservices werden die Informationen zu blaa  
+Webservices liefern Barcode sowie zugehörige Produktdaten (mitunter ausschließlich auf Filterkriterium bezogen)
+Die Daten sind nicht im Barcode/der Produktnummer (European Article Number - EAN) enthalten.
+Es gibt jedoch Projekte, die Produktzusammensetzungen in Datenbanken sammeln und mit der EAN verknüpfen. Leider gibt es keine OpenSource, aber es gibt ein Projekt (http://opengtindb.org), das nach dem Wiki-Prinzip Daten sammelt und gegen eine Spende Datenbankzugriff gewährt.  
+  
+**Barcode-Scanner**  
+Barcode-Scanner wird über das xy-Plug-In auf xyz-Art implementiert
+  
+**Gestalten des GUI**  
+Wird mit dem Tool xy angestrebt , soll den Gestaltungsgrundsätzen entsprechen sowie  
+...... Usabilty...........  
+  
+**Programmieren der Anwendung**  
+xyz
+  
+**Geplante technische Umsetzung**
+
+|                 |                  |                    |
+|-----------------|------------------|--------------------|
+| IDE             | Codename One     | Crosscompile IDE   |
+| Webservice/ API | www.laktonaut.de | Angaben zu Laktose |
+| Barcode-Scanner | xxx              |                    |
+
+
+## Meilensteinplanung  
+  
+| Epic               | Story/ Aufgabe                                                                                            | Ergebnis                               |
+|--------------------|-----------------------------------------------------------------------------------------------------------|----------------------------------------|
+| Analyse/ Recherche | Beschreiben des Projektziels                                                                              | Exposee                                |
+|                    | Recherche technische Umsetzungsmöglichkeiten                                                              | IDE Webservice Mock-Up - Tool          |
+|                    | Vorentwurf Design                                                                                         |                                        |
+|                    | Zusammentragen der Ergebnisse                                                                             | Konzept                                |
+|                    |                                                                                                           |                                        |
+| Design             | KlickDummy / Wireframe/ MockUp                                                                            | Umzusetzendes GUI                      |
+|                    |                                                                                                           |                                        |
+| Implementierung    |                                                                                                           | lauffähige App                         |
+|                    |                                                                                                           |                                        |
+| Test/ Abnahme      | Test der lauffähigen Komponentedurch unterschiedliche (Test-) Nutzer, (auf unterschiedlichen Plattformen) |                                        |
+|                    | Einreichen zur Abnahme durch die Dozenten                                                                 | Abnahme/ Anpassungs-/ Änderungswünsche |
+|                    | Anpassen eventueller Änderungswünsche                                                                     | Abnahmereifes Produkt                  |
+|                    |                                                                                                           |                                        |
+| Dokumentation      | Überarbeitung der laufenden Doku/ Erstellen der Doku                                                      | Übergabedokumentation                  |
+
+  
+  
+  
+
+
 
 
 
