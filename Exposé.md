@@ -1,9 +1,11 @@
-# LIV - Lebensmittelinhaltsstoffverifizierer
-**Eine Smartphone-App, die Menschen mit Lebensmittelunverträglichkeiten unerwünschte Inhaltsstoffe von Lebensmitteln auf einen Blick erfassen lässt.**
+![equal-IT Logo](https://github.com/equal-it/liv/blob/images/equalIT_Logo.png?raw=true)
   
-![equal-IT Logo](https://github.com/equal-it/liv/blob/images/equalIT_Logo.png?raw=true)  
+# LIV - Lebensmittelinhaltsstoffverifizierer
+**Eine Smartphone-App, die Menschen mit Lebensmittelunverträglichkeiten unerwünschte Inhaltsstoffe von Lebensmitteln auf einen Blick erfassen lässt.**  
+  
+  
+## Projektorganisation  
 
-## Projektorganisation
 ### Projektteam  
 Das Team equal-IT besteht aus den nachfolgend genannten Teammitgliedern.  
 Die Projektleitung obliegt Frau Martus. 
