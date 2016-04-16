@@ -205,6 +205,9 @@ _Zeitaufwendungen gemeinsam am Freitag, 15.04.2016 definieren_
 
 # Architektur(Bild!)
 
-![](http://equal-it.de/pictures/LIV_Architecture_Ver1.png)
+LIV soll auf Basis einer Microservices-Architektur entwickelt werden.
+Diese ist gut skalierbar, gut erweiterbar, lässt sich in unabhängig voneinander arbeitenden Teams umsetzen, ist agil umsetzbar, hat eine gute Testbarkeit und geringere Anforderungen an das Endgerät (Smartphone) und hat einen gut handhabbaren Entwicklungsaufwand, weil die Funktionalitäten isoliert entwickelt werden können.
+
+![LIV Architektur](http://equal-it.de/pictures/LIV_Architecture_Ver1.png)
 
 # Technologien
