@@ -217,8 +217,11 @@ LIV soll zunächst mit Grundfunktionen ausgestattet werden, die bei Erfolg des P
 - Eclipse
 - CodenameOne
 - GitHub
+- Jira
+- Adobe Connect
 - Skype
 - Slack
+- E-Mail
 - Visual Paradigm
 - Gliffy
 - PC (Windows)
