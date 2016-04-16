@@ -205,6 +205,6 @@ _Zeitaufwendungen gemeinsam am Freitag, 15.04.2016 definieren_
 
 # Architektur(Bild!)
 
-
+![](http://equal-it.de/pictures/LIV_Architecture_Ver1.png)
 
 # Technologien
