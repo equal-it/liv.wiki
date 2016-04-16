@@ -1,3 +1,97 @@
+# LIV - Lebensmittelinhaltsstoffverifizierer
+**Eine Smartphone-App, die Menschen mit Lebensmittelunverträglichkeiten unerwünschte Inhaltsstoffe von Lebensmitteln auf einen Blick erfassen lässt.**
+
+## Projektorganisation
+### Projektteam  
+Das Team equal-IT besteht aus den nachfolgend genannten Teammitgliedern.  
+Die Projektleitung obliegt Frau Martus. 
+
+| Teammitglied     | Slack | mailto  |
+|------------------|-------|---------|
+| TEAM equal-IT     | [team@slack](https://beuthswtprojekt.slack.com/archives/equal-it)     | team@equal-IT.de   |
+| Anne Martus      | [anne@slack](https://beuthswtprojekt.slack.com/messages/@anne_martus)     | anne@equal-IT.de    |
+| Anica Vollbrecht | [anica@slack](https://beuthswtprojekt.slack.com/messages/@anica_vollbrecht)     | anica@equal-IT.de   |
+| Melanie Maloku   | [melanie@slack](https://beuthswtprojekt.slack.com/team/melanie)     | melanie@equal-IT.de |
+| Felix Wyrwal     | [felix@slack](https://beuthswtprojekt.slack.com/messages/@felixwyrwal)     | felix@equal-IT.de   |
+| Kevin Prause     | [kevin@slack](https://beuthswtprojekt.slack.com/messages/@kevin)     | kevin@equal-IT.de   |
+
+### Projektkommunikation  
+Als primäre Kommunikationsmittel während der Projektphase werden das Telefon, E-Mail sowie das Projektmanagementtool Jira festgelegt.
+Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird den Dozenten Herrn xx und Frau xy ein Zugang zum Projektmanagementtool Jira eingerichtet und zugesandt, in dem grundlegende, inhaltliche und organisatorische Prozesse nachvollzogen werden können.
+
+## Projektziel
+**Kurzbeschreibung**  
+Die zu erstellende App soll via scannen des Barcodes eines Lebensmittels, dem Nutzer in Form einer Ampel darstellen, ob dieses Lebensmittel die via Filterkriterien zuvor definierten, auszuschließenden  Inhaltsstoffe enthält oder unbedenklich ist. 
+
+**Ausführliche Beschreibung**   
+Menschen, die aus verschiedenen Gründen bestimmte Inhaltsstoffe in Lebensmitteln nicht zu sich nehmen können oder möchten, müssen beim Einkauf im Supermarkt oft viel Zeit investieren, um die gewünschte Information aus der Liste der Inhaltsstoffe herauszusuchen. Hierbei helfen soll "LIV" - der Lebensmittelinhaltsstoffverifizierer von equal-it.
+
+Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzerinnen und Nutzer auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. Sollte das Produkt nicht vorhanden sein, hat der Nutzer/die Nutzerin die Möglichkeit, das Produkt in der OpenSource-Datenbank auf Wiki-Prinzip zu ergänzen (_Link_...), verpflichtend ist dies jedoch nicht.
+
+
+### Anwendungsfälle
+
+**_User Stories oder Use Case Diagram oder beides??_**
+
+**_Als_**    Nutzer mit Lebensmittelmittelunverträglichkeit  
+**_Möchte ich_**    nicht gewünschte Inhaltsstoffe via Filterbedingungen wie z.B. Laktose auswählen  
+**_So dass_**    die Produkte auf diesen Inhaltsstoff hin überprüft werden.
+
+**_Als_**   Nutzer mit Lebensmittelmittelunverträglichkeit  
+**_Möchte ich_**    den Barcode des von mir gewählten Produktes einscannen  
+**_So dass_**    ein Abgleich zwischen den Filterkriterien und Produktdaten erfolgen kann.  
+  
+**_Als_**   Nutzer mit Lebensmittelmittelunverträglichkeit  
+**_Möchte ich_**    in einer Ampel dargestellt bekommen, ob das Produkt die von mir als unverträglich definierten Inhaltsstoffe enthält  
+**_So dass_**    ich anhand dessen entscheiden kann, ob ich dieses Produkt käuflich erwerben/ zu mir nehmen möchte.  
+  
+### Muss-Kriterien
+
+**Filter-Inhaltsstoffe**  
+Die nachfolgend benannten Filterkriterien sollen individuell vom Nutzer auswählbar sein.  
+* **laktosefrei**
+* glutenfrei
+* bio
+* vegan
+* vegetarisch
+* diätisch  
+  
+**Barcode-Scanner**  
+Über die Kamera des Smartphones kann der Barcode des Produktes/ der Produkte gescannt werden.
+
+**Ampelvisualisierung**  
+Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den zuvor definierten Filterkriterien hat als Ergebnis die folgende visualisierte Anzeige:
+
+"rot":    Das Produkt enthält einen der zuvor ausgewählten Inhaltsstoffe  
+"gelb":   Das Produkt ist noch nicht in der Datenbank enthalten bzw. die Angaben sind unvollständig  
+"grün":   Das Produkt enthält keinen der zuvor ausgewählten Inhaltsstoffe  
+ 
+  
+### Wunsch-Kriterien  
+
+* Produktinformationen  
+ * Fair Trade
+ * Herkunftsland
+* Nährwertangaben
+* Möglichkeit Fehler zu melden
+
+
+
+
+
+_Bei der erstmaligen Verwendung_ von "LIV" wird der Anwender oder die Anwenderin direkt in die Einstellungen geführt, wo _xx_ Kriterien für die künftige Filterung ausgewählt werden können. Die App ist damit eingerichtet und startklar. Über die Kamera kann der Barcode des Produktes gescannt werden. 
+
+Die Startansicht der App enthält die folgenden Optionen:
+
+* Produkt scannen
+* Einstellungen (Inhaltsstoffe einstellen)
+* Datenbank ergänzen
+* Impressum
+
+
+
+
+
 # Aufgabenbeschreibung (1 Seite)
 
 # Fahrplan / Teilschritte
