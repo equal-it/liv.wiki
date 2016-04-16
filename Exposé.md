@@ -92,6 +92,7 @@ Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den
   
 ### Wunsch-Kriterien  
 
+* Möglichkeit, nicht in der Datenbank enthaltene Lebensmittel in der/einer OpenSource-Datenbank auf Wiki-Prinzip zu ergänzen  
 * Produktinformationen  
  * Fair Trade
  * Herkunftsland
