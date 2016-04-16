@@ -205,4 +205,6 @@ _Zeitaufwendungen gemeinsam am Freitag, 15.04.2016 definieren_
 
 # Architektur(Bild!)
 
+![Microservice-Architecture LIV](ftp://23317-35147-ftp@ftp.anne-martus.de/equal-it/pictures/LIV_Architecture_Ver1.png)
+
 # Technologien
