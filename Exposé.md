@@ -46,7 +46,7 @@ Die zu erstellende App soll via scannen des Barcodes eines Lebensmittels, dem Nu
 **Ausführliche Beschreibung**   
 Menschen, die aus verschiedenen Gründen bestimmte Inhaltsstoffe in Lebensmitteln nicht zu sich nehmen können oder möchten, müssen beim Einkauf im Supermarkt oft viel Zeit investieren, um die gewünschte Information aus der Liste der Inhaltsstoffe herauszusuchen. Hierbei helfen soll "LIV" - der Lebensmittelinhaltsstoffverifizierer von equal-it.
 
-Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzerinnen und Nutzer auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. Sollte das Produkt nicht vorhanden sein, hat der Nutzer/die Nutzerin die Möglichkeit, das Produkt in der OpenSource-Datenbank auf Wiki-Prinzip zu ergänzen (_Link_...), verpflichtend ist dies jedoch nicht.
+Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzerinnen und Nutzer auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. 
 
 
 ### Anwendungsfälle
@@ -150,9 +150,9 @@ xyz
   
   
 
+-------------------
 
-
-
+Sollte das Produkt nicht vorhanden sein, hat der Nutzer/die Nutzerin die Möglichkeit, das Produkt in der OpenSource-Datenbank auf Wiki-Prinzip zu ergänzen (_Link_...), verpflichtend ist dies jedoch nicht.
 
 _Bei der erstmaligen Verwendung_ von "LIV" wird der Anwender oder die Anwenderin direkt in die Einstellungen geführt, wo _xx_ Kriterien für die künftige Filterung ausgewählt werden können. Die App ist damit eingerichtet und startklar. Über die Kamera kann der Barcode des Produktes gescannt werden. 
 
