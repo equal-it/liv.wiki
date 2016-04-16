@@ -1,5 +1,7 @@
 # LIV - Lebensmittelinhaltsstoffverifizierer
 **Eine Smartphone-App, die Menschen mit Lebensmittelunverträglichkeiten unerwünschte Inhaltsstoffe von Lebensmitteln auf einen Blick erfassen lässt.**
+  
+![equal-IT Logo](https://github.com/equal-it/liv/blob/images/equalIT_Logo.png?raw=true)  
 
 ## Projektorganisation
 ### Projektteam  
