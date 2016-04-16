@@ -11,7 +11,7 @@ Die Projektleitung obliegt Frau Martus.
 | TEAM equal-IT     | [team@slack](https://beuthswtprojekt.slack.com/archives/equal-it)     | team@equal-IT.de   |
 | Anne Martus      | [anne@slack](https://beuthswtprojekt.slack.com/messages/@anne_martus)     | anne@equal-IT.de    |
 | Anica Vollbrecht | [anica@slack](https://beuthswtprojekt.slack.com/messages/@anica_vollbrecht)     | anica@equal-IT.de   |
-| Melanie Maloku   | [melanie@slack](https://beuthswtprojekt.slack.com/team/melanie)     | melanie@equal-IT.de |
+| Melanie Maloku   | [melanie@slack](https://beuthswtprojekt.slack.com/messages/@melanie)     | melanie@equal-IT.de |
 | Felix Wyrwal     | [felix@slack](https://beuthswtprojekt.slack.com/messages/@felixwyrwal)     | felix@equal-IT.de   |
 | Kevin Prause     | [kevin@slack](https://beuthswtprojekt.slack.com/messages/@kevin)     | kevin@equal-IT.de   |
 
