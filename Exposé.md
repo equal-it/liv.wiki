@@ -100,7 +100,7 @@ Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den
 * Möglichkeit Fehler zu melden
 
 
-## Solution
+## Lösungsansätze
 
 **Webservice/ API/ Barcode**  
 Über den/ diverse Webservices werden die Informationen zu blaa  
