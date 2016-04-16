@@ -66,8 +66,7 @@ In der Ansicht der Ampelanzeige gibt es folgende Optionen:
 * Nährwertangaben
 * Möglichkeit Fehler zu melden
 
-## Abgrenzungskriterien
-* soll nicht darstellen was andere darstellen ;)
+## Abgrenzungskriterien  
 * keine Diät-App, wie so viele andere
 * Zielgruppe: Menschen, die z.B. aus gesundheitlichen Gründen auf bestimmte Inhaltsstoffe achten müssen
 
