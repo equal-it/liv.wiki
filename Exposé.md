@@ -18,22 +18,22 @@ Die Projektleitung obliegt Frau Martus.
 | Kevin Prause     | [kevin@slack](https://beuthswtprojekt.slack.com/messages/@kevin)     | kevin@equal-IT.de   |
 
 ### Projektkommunikation/ Projektmanagement  
-Als primäre Kommunikationsmittel während der Projektphase werden die nachfolgenden Tools/ Frameworks festgelegt.  
+Als primäre Kommunikationsmittel während der Projektphase werden die nachfolgenden Tools/ Frameworks festgelegt.  
    
 **JIRA**  
-Das Projekt wird in Sprints organisiert, die vom Team nach erfolgter Aufwandsschätzung.....  
-Dient dem Überblick über die laufenden, sowie ausstehenden Arbeiten, ...., Statusberichten.....  
+Das Projekt wird in Sprints organisiert, die vom Team nach erfolgter Aufwandsschätzung festgelegt werden.  
+Es dient dem Überblick zu laufenden und ausstehenden Arbeiten, sowie fertiggestellten Aufgaben. Die entsprechenden Statusberichte können nach Bedarf in verschiedenen Formen und mit selektierten Daten ausgegeben werden.
 
 **SLACK**  
-Zur schnellen Kommunikation projektintern, sowie der Kommunikation mit den Dozenten,  
+Messanger zum schnellen Informationsaustausch projektintern, sowie der Kommunikation mit den Dozenten.   
   
 **GITHUB**  
 Hauptsächlich Code....  
   
 **GITHUB WIKI**  
-zur laufenden Dokumentation der....
+Hier werden die Teilschritte des Projektes fortlaufend dokumentiert.
 
-_Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird den Dozenten Herrn xx und Frau xy ein Zugang zum Projektmanagementtool Jira eingerichtet und zugesandt, in dem grundlegende, inhaltliche und organisatorische Prozesse nachvollzogen werden können._  
+_Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird den Dozenten Herrn Edlich ein Zugang zum Projektmanagementtool Jira eingerichtet und zugesandt, in dem grundlegende, inhaltliche und organisatorische Prozesse nachvollzogen werden können._  
 
   
 
@@ -76,10 +76,10 @@ Folgende Filterkriterien kommen dafür in Frage:
 * _vegetarisch_  
 * _diätisch_  
  
-(Ziel dieses Projektes ist in erster Linie der Abgleich des Kriteriums **laktosefrei**. Alle weiteren werden bei freien Kapazitäten ...)  
+(Ziel dieses Projektes ist in erster Linie der Abgleich des Kriteriums **laktosefrei**. Alle weiteren werden bei freien Kapazitäten hinzugefügt)  
   
 **Barcode-Scanner**  
-Über die Kamera des Smartphones kann der Barcode des Produktes/ der Produkte gescannt werden.
+Über die Kamera des Smartphones kann der Barcode des Lebensmittels gescannt werden.
 
 **Ampelvisualisierung**  
 Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den zuvor definierten Filterkriterien hat als Ergebnis die folgende visualisierte Anzeige:
