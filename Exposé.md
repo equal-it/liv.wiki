@@ -115,10 +115,7 @@ Ein Barcode-Scanner, welcher auf die Kamera des jeweiligen mobilen Endgerätes z
 
   
 **GUI**  
-Es wird die 
-Da davon auszugehen ist, das diese App zunehmend unterwegs genutzt und in zeitkritischen Situationen genutzt wird, wird viel Wert auf eine einfach zu bedienende, sowie den Inhalt mit einem Blick zu erfassende Oberfläche gelegt.   
-soll den Gestaltungsgrundsätzen entsprechen sowie  
-...... Usabilty...........  
+Da davon auszugehen ist, das diese App zunehmend unterwegs und in zeitkritischen Situationen genutzt wird, liegt die oberste Priorität auf einer Oberfläche, die sich mit einem Blick erfassen lässt als auch einfach zu bedienen ist. 
   
 **Programmieren der Anwendung**  
 xyz
