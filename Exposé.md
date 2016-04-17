@@ -128,56 +128,11 @@ _(**Programmieren der Anwendung**)_
 | Analyse         | Beschreiben des Projektziels, Recherche technische Umsetzungsmöglichkeiten, Akteure und Anwendungsfälle (Use-Case Diagramm)                                                                      | Konzept               |
 | Definition      | Requirements (Epics, Beschreibung, Grad der Verbindlichkeit, Priorität)                                                                                                                          |                       |
 | Entwurf         | Zusammensetzung des Programms, Hierarchie, Architektur; Design der Benutzeroberfläche Mock-up / Wireframe; Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm                              | umzusetzendes GUI     |
-| Implementierung | Umsetzung der Systemkomponenten traffic light, Barcode Scan, GUI...                                                                                                                              | Prototyp              |
+| Implementierung | Umsetzung der Systemkomponenten Ampel, Barcode Scan, GUI                                                                                                                              | Prototyp              |
 | Test/ Abnahme   | Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen); Einreichen zur Test-Abnahme durch die Dozenten; Anpassen eventueller Änderungswünsche | Abnahmereifes Produkt |
 | Dokumentation   | Überarbeitung der laufenden Doku/ Erstellen der Doku                                                                                                                                             | Übergabedokumentation |
   
-   
- xxxxxxxxxx  
   
-
-  
-| Epic            	| Story/ Aufgabe                                                                                                                                                                                            	| Ergebnis              	|
-|-----------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------------------	|
-| Analyse         	| Beschreiben des Projektziels,   Recherche technische Umsetzungsmöglichkeiten , Akteure und Anwendungsfälle (Use-Case Diagramm)                                                                                                                             	| Exposé, Konzept   	|
-| Design          	| Mock-Up erstellen                                                                                                                                                                                         	| Umzusetzendes GUI     	|
-| Implementierung 	|                                                                                                                                                                                                           	| lauffähige App        	|
-| Test/ Abnahme   	| Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen), Einreichen zur Abnahme durch die Dozenten, Anpassen eventueller Änderungswünsche 	| Abnahmereifes Produkt 	|
-| Dokumentation   	| Überarbeitung der laufenden Doku/ Erstellen der Doku                                                                                                                                                      	| Übergabedokumentation 	|
- 
-  
-  
-### Fahrplan / Teilschritte
-
-**Analyse**
- 
-* Akteure und Anwendungsfälle (Use-Case Diagramm), 
-
-**Definition**
-
-* Requirements (Epics, Beschreibung, Grad der Verbindlichkeit und Priorität)
-* funktionale und nicht funktionale Anforderungen
-* Datenmodell
-
-**Entwurf**
-
-* Zusammensetzung des Programms, Hierarchie, Architektur
-
-* Design Benutzeroberfläche (Mock-up)/ Wireframe
-* Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm, 
-
-**Implementierung**
-
-* Umsetzung der Systemkomponenten (traffic lieght, uI...
-Erstellen Prototyp
-
-Testen wir
-
-**Abnahme / Einführung**
-
-* Übergabe der App
-* Übergabe der Dokumentation
-
 
 # Architektur
 
