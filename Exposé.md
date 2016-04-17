@@ -123,6 +123,18 @@ _(**Programmieren der Anwendung**)_
   
 ## Meilensteinplanung  
   
+| Epic     	| Analyse                                         	| Definition                                                              	| Entwurf                                                  	| Implementierung                                                      	| Test/ Abnahme                                                                                               	| Dokumentation         	|
+|----------	|-------------------------------------------------	|-------------------------------------------------------------------------	|----------------------------------------------------------	|----------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------	|-----------------------	|
+| Stories  	| Beschreiben des Projektziels                    	| Requirements (Epics, Beschreibung, Grad der Verbindlichkeit, Priorität) 	| Zusammensetzung des Programms, Hierarchie, Architektur   	| Umsetzung der Systemkomponenten traffic light, Barcode Scan, GUI...  	| Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen),  	| laufende Erstellung   	|
+|          	| Recherche technische Umsetzungsmöglichkeiten    	|                                                                         	| Design der Benutzeroberfläche Mock-up / Wireframe        	|                                                                      	| Einreichen zur Test-Abnahme durch die Dozenten                                                              	| Anpassungen           	|
+|          	| Akteure und Anwendungsfälle (Use-Case Diagramm) 	|                                                                         	| Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm 	|                                                                      	| Anpassen eventueller Änderungswünsche                                                                       	|                       	|
+| Ergebnis 	| Konzept                                         	|                                                                         	| GUI                                                      	| Prototyp                                                             	| Abnahmereifes Produkt                                                                                       	| Übergabedokumentation 	|
+  
+   
+ xxxxxxxxxx  
+  
+
+  
 | Epic            	| Story/ Aufgabe                                                                                                                                                                                            	| Ergebnis              	|
 |-----------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------------------	|
 | Analyse         	| Beschreiben des Projektziels,   Recherche technische Umsetzungsmöglichkeiten , Akteure und Anwendungsfälle (Use-Case Diagramm)                                                                                                                             	| Exposé, Konzept   	|
