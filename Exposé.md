@@ -130,7 +130,7 @@ _(**Programmieren der Anwendung**)_
 | Entwurf         | Zusammensetzung des Programms, Hierarchie, Architektur; Design der Benutzeroberfläche Mock-up / Wireframe; Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm                              | umzusetzendes GUI     |
 | Implementierung | Umsetzung der Systemkomponenten Ampel, Barcode Scan, GUI                                                                                                                              | Prototyp              |
 | Test/ Abnahme   | Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen); Einreichen zur Test-Abnahme durch die Dozenten; Anpassen eventueller Änderungswünsche | Abnahmereifes Produkt |
-| Dokumentation   | Überarbeitung der laufenden Doku/ Erstellen der Doku                                                                                                                                             | Übergabedokumentation |
+| Dokumentation   | Überarbeitung der laufenden Doku/ Erstellen der Dokumentation                                                                                                                                             | Übergabedokumentation |
   
   
 
