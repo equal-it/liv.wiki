@@ -130,7 +130,7 @@ Vorbehaltlich der Ergebnisse der Analyse findet die Programmentwicklung in der P
 | Definition      | Requirements (Epics, Beschreibung, Grad der Verbindlichkeit, Priorität)                                                                                                                          |                       |
 | Entwurf         | Zusammensetzung des Programms, Hierarchie, Architektur; Design der Benutzeroberfläche Mock-up / Wireframe; Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm                              | umzusetzendes GUI     |
 | Implementierung | Umsetzung der Systemkomponenten Ampel, Barcode Scan, GUI                                                                                                                              | Prototyp              |
-| Test/ Abnahme   | Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen); Einreichen zur Test-Abnahme durch die Dozenten; Anpassen eventueller Änderungswünsche | Abnahmereifes Produkt |
+| Test / Abnahme   | Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen); Einreichen zur Test-Abnahme durch die Dozenten; Anpassen eventueller Änderungswünsche | Abnahmereifes Produkt |
 | Dokumentation   | Überarbeitung der laufenden Dokumentation und Finalisierung                                                                                                                                             | Übergabedokumentation |
   
   
