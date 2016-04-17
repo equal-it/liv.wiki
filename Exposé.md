@@ -42,7 +42,7 @@ Chaträume, welche während des Projektes für regelmäßige Teammeetings genutz
 
 ## Projektziel
  
-Die zu erstellende App LIV soll dem Nutzer in Form einer Ampel darstellen, ob es die via Filterkriterien zuvor definierten, auszuschließenden  Inhaltsstoffe enthält oder unbedenklich ist. Der Abgleich der Inhaltsstoffe des Lebensmittels erfolgt via scannen des Barcodes.
+Die zu erstellende App LIV soll dem Nutzer in Form einer Ampel darstellen, ob es die via Filterkriterien zuvor definierten, auszuschließenden  Inhaltsstoffe enthält oder unbedenklich ist. Die Verifikation der Inhaltsstoffe des Lebensmittels erfolgt via scannen des Barcodes.
 
 Menschen, die aus verschiedenen Gründen bestimmte Inhaltsstoffe in Lebensmitteln nicht zu sich nehmen können oder möchten, müssen beim Einkauf im Supermarkt oft viel Zeit investieren, um die gewünschte Information aus der Liste der Inhaltsstoffe herauszusuchen. Hierbei helfen soll "LIV" - der Lebensmittelinhaltsstoffverifizierer von equal-it.
 
