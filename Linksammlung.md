@@ -16,6 +16,7 @@
 * http://www.tablesgenerator.com/markdown_tables
 
 ## Architekturen
+* http://moodle.oncampus.de/pluginfile.php/625749/mod_resource/content/1/software-architecture-patterns.pdf
 * https://www.is.uni-muenster.de/pi/lehre/ws0405/seminar/10Architekturmuster.pdf
 * https://www.tu-braunschweig.de/Medien-DB/isf/sse/vl5_entwurf.pdf
 * http://www.lab4inf.fh-muenster.de/lab4inf/docs/OO-Systeme/08-ArchitekturMuster.pdf
