@@ -103,14 +103,14 @@ Nach erfolgter Projektfinanzierung und erfolgreicher Einführung sind weitere Mo
 
 ## Lösungsansätze  
   
-**API / Programmierstellen**  
-[Laktonaut](http://www.laktonaut.de/api-doku.html) stellt eine Programmierschnittstelle (API) zur Verfügung, über die fremde Anwendungen Informationen aus der Lebensmitteldatenbank beziehen können um diese mit einer EAN/ Barcode-Nummer zu vergleichen und auf die Merkmale laktosefrei/ laktosehaltig hin zu überprüfen.
+**API / Programmierschnittstellen**  
+[Laktonaut](http://www.laktonaut.de/api-doku.html) stellt eine Programmierschnittstelle (API) zur Verfügung, über die externe Anwendungen Informationen aus der Lebensmitteldatenbank beziehen können, um diese mit einer EAN / Barcode-Nummer zu vergleichen und auf die Merkmale laktosefrei / laktosehaltig hin zu überprüfen.
 
-Darüber hinaus gibt es weitere Projekte, welche Produktzusammensetzungen in Datenbanken sammeln und mit der EAN verknüpfen. Beispielsweise aufzuführen sei hier http://opengtindb.org, welches nach dem Wiki-Prinzip Daten sammelt und gegen eine Spende Datenbankzugriff gewährt.  
-Inwieweit im Rahmen dieses Projektes weitere Schnittstellen genutzt werden, wird .....
+Darüber hinaus gibt es weitere Projekte, welche Produktzusammensetzungen in Datenbanken sammeln und mit der EAN verknüpfen. Beispielsweise ei hier http://opengtindb.org aufgeführt, welches nach dem Wiki-Prinzip Daten sammelt und gegen eine Spende Datenbankzugriff gewährt.  
+  
   
 **Barcode-Scanner**  
-Barcode-Scanner wird über das xy-Plug-In auf xyz-Art implementiert
+Ein Barcode-Scanner welcher auf die Kamera des jeweiligen mobilen Endgerätes zugreift, wird in der App integriert und kann über die App gestartet werden.
 
 
   
