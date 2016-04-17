@@ -25,16 +25,14 @@ Als primäre Kommunikationsmittel während der Projektphase werden die nachfolge
 **JIRA**  
 Projektmanagement-Tool, welches dem Überblick zu laufenden, ausstehenden sowie fertiggestellten Aufgaben dient. Darüberhinaus können entsprechende Statusberichte nach Bedarf in verschiedenen Formen und mit selektierten Daten ausgegeben werden.    
 Das Projekt wird in Sprints organisiert, die vom Team nach erfolgter Aufwandsschätzung festgelegt werden. Die Epics mit zugehörigen Stories entsprechen den Meilensteinen des Projektes.  
-_Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird dem Dozenten Prof. Dr. Stefan Edlich ein Zugang eingerichtet und zugesandt, in dem er bei Bedarf grundlegende, inhaltliche und organisatorische Prozesse nachvollziehen kann._  
   
+    
 **Slack**  
 Messanger zum schnellen Informationsaustausch projektintern, sowie der Kommunikation mit den Dozenten.   
 
-**Skype/ Adobe Connect**  
+**Skype / Adobe Connect**  
 Chaträume, welche während des Projektes für regelmäßige Teammeetings genutzt werden.
 
-**E-Mail**  
-Zum Versenden von 
 
  
 
