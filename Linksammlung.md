@@ -1,4 +1,3 @@
-
 # EAN
 ## EAN-APIs
 * http://www.laktonaut.de/api-doku.html
@@ -8,6 +7,8 @@
 ## EAN-Infos
 * https://de.wikipedia.org/wiki/European_Article_Number
 
+
+# Technisches
 ## Schnellanleitung Git
 * https://rogerdudler.github.io/git-guide/index.de.html
 
@@ -22,3 +23,6 @@
 
 ### Architektur: Microservices
 ** http://www.heise.de/developer/artikel/Microservices-im-Zusammenspiel-mit-Continuous-Delivery-Teil-1-die-Theorie-2376386.html?artikelseite=2
+
+## IDEs
+* http://www.javaworld.com/article/2078740/mobile-java/java-ios-developer-open-source-java-ios-tools-compared.html
