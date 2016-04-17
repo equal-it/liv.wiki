@@ -23,19 +23,20 @@ Die Projektleitung obliegt Frau Martus.
 Als primäre Kommunikationsmittel während der Projektphase werden die nachfolgenden Tools/ Frameworks festgelegt.  
    
 **JIRA**  
-Das Projekt wird in Sprints organisiert, die vom Team nach erfolgter Aufwandsschätzung festgelegt werden.  
-Es dient dem Überblick zu laufenden und ausstehenden Arbeiten, sowie fertiggestellten Aufgaben. Die entsprechenden Statusberichte können nach Bedarf in verschiedenen Formen und mit selektierten Daten ausgegeben werden.
-
-**SLACK**  
+Projektmanagement-Tool, welches dem Überblick zu laufenden, ausstehenden sowie fertiggestellten Aufgaben dient. Darüberhinaus können entsprechende Statusberichte nach Bedarf in verschiedenen Formen und mit selektierten Daten ausgegeben werden.    
+Das Projekt wird in Sprints organisiert, die vom Team nach erfolgter Aufwandsschätzung festgelegt werden. Die Epics mit zugehörigen Stories entsprechen den Meilensteinen des Projektes.  
+_Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird dem Dozenten Prof. Dr. Stefan Edlich ein Zugang eingerichtet und zugesandt, in dem er bei Bedarf grundlegende, inhaltliche und organisatorische Prozesse nachvollziehen kann._  
+  
+**Slack**  
 Messanger zum schnellen Informationsaustausch projektintern, sowie der Kommunikation mit den Dozenten.   
-  
-**GITHUB**  
-Hauptsächlich Code....  
-  
-**GITHUB WIKI**  
-Hier werden die Teilschritte des Projektes fortlaufend dokumentiert.
 
-_Da das primäre Selbstverständnis von equal-IT Transparenz ist, wird den Dozenten Herrn Edlich ein Zugang zum Projektmanagementtool Jira eingerichtet und zugesandt, in dem grundlegende, inhaltliche und organisatorische Prozesse nachvollzogen werden können._  
+**Skype/ Adobe Connect**  
+Chaträume, welche während des Projektes für regelmäßige Teammeetings genutzt werden.
+
+**E-Mail**  
+Zum Versenden von 
+
+ 
 
   
 
@@ -50,10 +51,8 @@ Menschen, die aus verschiedenen Gründen bestimmte Inhaltsstoffe in Lebensmittel
 Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzerinnen und Nutzer auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. 
 
 
-### Anwendungsfälle
-
-**_User Stories oder Use Case Diagram oder beides??_**
-
+### Anwendungsfälle/ Grundfunktionen  
+  
 **_Als_**    Nutzer mit Lebensmittelmittelunverträglichkeit  
 **_Möchte ich_**    nicht gewünschte Inhaltsstoffe via Filterbedingungen wie z.B. Laktose auswählen  
 **_So dass_**    die Produkte auf diesen Inhaltsstoff hin überprüft werden.
@@ -66,11 +65,11 @@ Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit
 **_Möchte ich_**    in einer Ampel dargestellt bekommen, ob das Produkt die von mir als unverträglich definierten Inhaltsstoffe enthält  
 **_So dass_**    ich anhand dessen entscheiden kann, ob ich dieses Produkt käuflich erwerben/ zu mir nehmen möchte.  
   
+  
 ### Muss-Kriterien
 
 **Filter-Inhaltsstoffe**  
-Der Nutzer/ die Nutzerin erhält die Möglichkeit einen Filter für die von ihm/ ihr individuell zu überprüfenden Inhaltsstoffe auszuwählen.  
-Folgende Filterkriterien kommen dafür in Frage: 
+Der Nutzer/ die Nutzerin erhält die Möglichkeit einen Filter für die von ihm/ ihr individuell zu überprüfenden Inhaltsstoffe auszuwählen. Die folgenden Filterkriterien kommen dafür in Frage: 
 * **laktosefrei**
 * _glutenfrei_  
 * _bio_  
@@ -78,7 +77,7 @@ Folgende Filterkriterien kommen dafür in Frage:
 * _vegetarisch_  
 * _diätisch_  
  
-(Ziel dieses Projektes ist in erster Linie der Abgleich des Kriteriums **laktosefrei**. Alle weiteren werden bei freien Kapazitäten hinzugefügt)  
+Ziel dieses Projektes ist in erster Linie der Abgleich des Kriteriums **laktosefrei**. Alle weiteren werden bei freien Kapazitäten / kostenfreien Webservices hinzugefügt. 
   
 **Barcode-Scanner**  
 Über die Kamera des Smartphones kann der Barcode des Lebensmittels gescannt werden.
@@ -102,16 +101,18 @@ Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den
 * Möglichkeit Fehler zu melden
 
 
-## Lösungsansätze
+## Lösungsansätze  
+  
+**API / Programmierstellen**  
+[Laktonaut](http://www.laktonaut.de/api-doku.html) stellt eine Programmierschnittstelle (API) zur Verfügung, über die fremde Anwendungen Informationen aus der Lebensmitteldatenbank beziehen können um diese mit einer EAN/ Barcode-Nummer zu vergleichen und auf die Merkmale laktosefrei/ laktosehaltig hin zu überprüfen.
 
-**Webservice/ API/ Barcode**  
-Über den/ diverse Webservices werden die Informationen zu blaa  
-Webservices liefern Barcode sowie zugehörige Produktdaten (mitunter ausschließlich auf Filterkriterium bezogen)
-Die Daten sind nicht im Barcode/der Produktnummer (European Article Number - EAN) enthalten.
-Es gibt jedoch Projekte, die Produktzusammensetzungen in Datenbanken sammeln und mit der EAN verknüpfen. Leider gibt es keine OpenSource, aber es gibt ein Projekt (http://opengtindb.org), das nach dem Wiki-Prinzip Daten sammelt und gegen eine Spende Datenbankzugriff gewährt.  
+Darüber hinaus gibt es weitere Projekte, welche Produktzusammensetzungen in Datenbanken sammeln und mit der EAN verknüpfen. Beispielsweise aufzuführen sei hier http://opengtindb.org, welches nach dem Wiki-Prinzip Daten sammelt und gegen eine Spende Datenbankzugriff gewährt.  
+Inwieweit im Rahmen dieses Projektes weitere Schnittstellen genutzt werden, wird .....
   
 **Barcode-Scanner**  
 Barcode-Scanner wird über das xy-Plug-In auf xyz-Art implementiert
+
+
   
 **Gestalten des GUI**  
 Wird mit dem Tool xy angestrebt , soll den Gestaltungsgrundsätzen entsprechen sowie  
@@ -120,15 +121,7 @@ Wird mit dem Tool xy angestrebt , soll den Gestaltungsgrundsätzen entsprechen s
 **Programmieren der Anwendung**  
 xyz
   
-**Geplante technische Umsetzung**
-
-|                 |                  |                    |
-|-----------------|------------------|--------------------|
-| IDE             | Codename One     | Crosscompile IDE   |
-| Webservice/ API | www.laktonaut.de | Angaben zu Laktose |
-| Barcode-Scanner | xxx              |                    |
-
-
+  
 ## Meilensteinplanung  
   
 | Epic            	| Story/ Aufgabe                                                                                                                                                                                            	| Ergebnis              	|
@@ -139,35 +132,9 @@ xyz
 | Test/ Abnahme   	| Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen), Einreichen zur Abnahme durch die Dozenten, Anpassen eventueller Änderungswünsche 	| Abnahmereifes Produkt 	|
 | Dokumentation   	| Überarbeitung der laufenden Doku/ Erstellen der Doku                                                                                                                                                      	| Übergabedokumentation 	|
  
-
-
-
-
   
   
-  
-
--------------------
-
-Sollte das Produkt nicht vorhanden sein, hat der Nutzer/die Nutzerin die Möglichkeit, das Produkt in der OpenSource-Datenbank auf Wiki-Prinzip zu ergänzen (_Link_...), verpflichtend ist dies jedoch nicht.
-
-_Bei der erstmaligen Verwendung_ von "LIV" wird der Anwender oder die Anwenderin direkt in die Einstellungen geführt, wo _xx_ Kriterien für die künftige Filterung ausgewählt werden können. Die App ist damit eingerichtet und startklar. Über die Kamera kann der Barcode des Produktes gescannt werden. 
-
-Die Startansicht der App enthält die folgenden Optionen:
-
-* Produkt scannen
-* Einstellungen (Inhaltsstoffe einstellen)
-* Datenbank ergänzen
-* Impressum
-
-
-
-
-
-# Aufgabenbeschreibung (1 Seite)
-
-# Fahrplan / Teilschritte
- (avo/mma)
+### Fahrplan / Teilschritte
 
 **Analyse**
  
@@ -196,7 +163,6 @@ Die Startansicht der App enthält die folgenden Optionen:
 * Übergabe der App
 * Übergabe der Dokumentation
 
-_Zeitaufwendungen gemeinsam am Freitag, 15.04.2016 definieren_
 
 # Architektur
 
@@ -212,11 +178,6 @@ LIV soll zunächst mit Grundfunktionen ausgestattet werden, die bei Erfolg des P
 - Eclipse
 - CodenameOne
 - GitHub
-- Jira
-- Adobe Connect
-- Skype
-- Slack
-- E-Mail
 - Visual Paradigm
 - Gliffy
 - PC (Windows)
