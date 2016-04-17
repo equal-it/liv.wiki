@@ -119,7 +119,7 @@ Da davon auszugehen ist, das diese App zunehmend unterwegs und in zeitkritischen
   
   
 **Programmieren der Anwendung**  
-Vorbehaltlich der Ergebnisse der Analyse findet die Programmentwicklung in der Programmiersprache Java über das Plugin Codenname One in Eclipse statt.
+Vorbehaltlich der Ergebnisse der Analyse findet die Programmentwicklung in der Programmiersprache Java über das Plugin CodennameOne in Eclipse statt.
 
   
 ## Meilensteinplanung  
@@ -138,7 +138,7 @@ Vorbehaltlich der Ergebnisse der Analyse findet die Programmentwicklung in der P
 # Architektur
 
 LIV soll auf Basis einer Microservices-Architektur entwickelt werden.
-Diese ist gut skalierbar, gut erweiterbar, lässt sich in unabhängig voneinander arbeitenden Teams umsetzen, ist agil umsetzbar, hat eine gute Testbarkeit und geringere Anforderungen an das Endgerät (Smartphone) und hat einen gut handhabbaren Entwicklungsaufwand, weil die Funktionalitäten isoliert entwickelt werden können.
+Diese ist gut skalierbar und erweiterbar, lässt sich in unabhängig voneinander arbeitenden Teams realisieren, ist agil umsetzbar, hat eine gute Testbarkeit, geringere Anforderungen an das Endgerät (Smartphone) und hat einen gut handhabbaren Entwicklungsaufwand, weil die Funktionalitäten isoliert entwickelt werden können.
 LIV soll zunächst mit Grundfunktionen ausgestattet werden, die bei Erfolg des Produkts um weitere Funktionen ergänzt werden sollen. Deshalb ist eine flexible und modular erweiterbare Grundstruktur unabdingbar. 
 
 ![LIV Architektur](http://equal-it.de/pictures/LIV_Architecture_Ver1.png)
