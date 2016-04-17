@@ -67,7 +67,7 @@ Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit
 ### Muss-Kriterien
 
 **Filter-Inhaltsstoffe**  
-Nutzer/innen enthalten die Möglichkeit einen Filter für die individuell zu überprüfenden Inhaltsstoffe zu setzen. Die folgenden Filterkriterien kommen dafür in Frage: 
+Nutzer/innen erhalten die Möglichkeit einen Filter für die individuell zu überprüfenden Inhaltsstoffe zu setzen. Die folgenden Filterkriterien kommen dafür in Frage: 
 * **laktosefrei**
 * _glutenfrei_  
 * _bio_  
