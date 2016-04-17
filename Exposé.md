@@ -19,8 +19,8 @@ Die Projektleitung obliegt Frau Martus.
 | Felix Wyrwal     | [felix@slack](https://beuthswtprojekt.slack.com/messages/@felixwyrwal)     | felix@equal-IT.de   |
 | Kevin Prause     | [kevin@slack](https://beuthswtprojekt.slack.com/messages/@kevin)     | kevin@equal-IT.de   |
 
-### Projektkommunikation/ Projektmanagement  
-Als primäre Kommunikationsmittel während der Projektphase werden die nachfolgenden Tools/ Frameworks festgelegt.  
+### Projektkommunikation / Projektmanagement  
+Als primäre Kommunikationsmittel während der Projektphase werden die nachfolgenden Tools / Frameworks festgelegt.  
    
 **JIRA**  
 Projektmanagement-Tool, welches dem Überblick zu laufenden, ausstehenden sowie fertiggestellten Aufgaben dient. Darüberhinaus können entsprechende Statusberichte nach Bedarf in verschiedenen Formen und mit selektierten Daten ausgegeben werden.    
