@@ -106,7 +106,7 @@ Nach erfolgter Projektfinanzierung und erfolgreicher Einführung sind weitere Mo
 **API / Programmierschnittstellen**  
 [Laktonaut](http://www.laktonaut.de/api-doku.html) stellt eine Programmierschnittstelle (API) zur Verfügung, über die externe Anwendungen Informationen aus der Lebensmitteldatenbank beziehen können, um diese mit einer EAN / Barcode-Nummer zu vergleichen und auf die Merkmale laktosefrei / laktosehaltig hin zu überprüfen.
 
-Darüber hinaus gibt es weitere Projekte, welche Produktzusammensetzungen in Datenbanken sammeln und mit der EAN verknüpfen. Beispielsweise ei hier http://opengtindb.org aufgeführt, welches nach dem Wiki-Prinzip Daten sammelt und gegen eine Spende Datenbankzugriff gewährt.  
+Darüber hinaus gibt es weitere Projekte, welche Produktzusammensetzungen in Datenbanken sammeln und mit der EAN verknüpfen. Beispielsweise sei hier http://opengtindb.org aufgeführt, welches nach dem Wiki-Prinzip Daten sammelt und gegen eine Spende Datenbankzugriff gewährt.  
   
   
 **Barcode-Scanner**  
