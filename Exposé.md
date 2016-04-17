@@ -42,8 +42,8 @@ Chaträume, welche während des Projektes für regelmäßige Teammeetings genutz
 
 ## Projektziel
  
-Die zu erstellende App soll via scannen des Barcodes eines Lebensmittels, dem Nutzer in Form einer Ampel darstellen, ob es die via Filterkriterien zuvor definierten, auszuschließenden  Inhaltsstoffe enthält oder unbedenklich ist. 
-  
+Die zu erstellende App LIV soll dem Nutzer in Form einer Ampel darstellen, ob es die via Filterkriterien zuvor definierten, auszuschließenden  Inhaltsstoffe enthält oder unbedenklich ist. Der Abgleich der Inhaltsstoffe des Lebensmittels erfolgt via scannen des Barcodes.
+
 Menschen, die aus verschiedenen Gründen bestimmte Inhaltsstoffe in Lebensmitteln nicht zu sich nehmen können oder möchten, müssen beim Einkauf im Supermarkt oft viel Zeit investieren, um die gewünschte Information aus der Liste der Inhaltsstoffe herauszusuchen. Hierbei helfen soll "LIV" - der Lebensmittelinhaltsstoffverifizierer von equal-it.
 
 Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzerinnen und Nutzer auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. 
