@@ -125,7 +125,7 @@ _(**Programmieren der Anwendung**)_
   
 | Epic            	| Story/ Aufgabe                                                                                                                                                                                            	| Ergebnis              	|
 |-----------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------------------	|
-| Analyse         	| Beschreiben des Projektziels,   Recherche technische Umsetzungsmöglichkeiten                                                                                                                              	| Exposé, Konzept   	|
+| Analyse         	| Beschreiben des Projektziels,   Recherche technische Umsetzungsmöglichkeiten , Akteure und Anwendungsfälle (Use-Case Diagramm)                                                                                                                             	| Exposé, Konzept   	|
 | Design          	| Mock-Up erstellen                                                                                                                                                                                         	| Umzusetzendes GUI     	|
 | Implementierung 	|                                                                                                                                                                                                           	| lauffähige App        	|
 | Test/ Abnahme   	| Test der lauffähigen Komponente durch unterschiedliche (Test-) Nutzer (auf unterschiedlichen Plattformen), Einreichen zur Abnahme durch die Dozenten, Anpassen eventueller Änderungswünsche 	| Abnahmereifes Produkt 	|
@@ -147,15 +147,17 @@ _(**Programmieren der Anwendung**)_
 
 **Entwurf**
 
-* Zusammensetzung des Programms, Hierarchie, etc.
-* Entwurf der Systemkomponenten
-* Benutzeroberfläche (Mock-up)
+* Zusammensetzung des Programms, Hierarchie, Architektur
+
+* Design Benutzeroberfläche (Mock-up)/ Wireframe
 * Komponentendiagramm, Klassendiagramm, Aktivitätsdiagramm, 
 
 **Implementierung**
 
-* Quelltext
-* Systemtest
+* Umsetzung der Systemkomponenten (traffic lieght, uI...
+Erstellen Prototyp
+
+Testen wir
 
 **Abnahme / Einführung**
 
