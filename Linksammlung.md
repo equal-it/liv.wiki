@@ -19,3 +19,6 @@
 * https://www.tu-braunschweig.de/Medien-DB/isf/sse/vl5_entwurf.pdf
 * http://www.lab4inf.fh-muenster.de/lab4inf/docs/OO-Systeme/08-ArchitekturMuster.pdf
 * https://www.st.cs.uni-saarland.de/edu/einst/08-arch.pdf
+
+### Architektur: Microservices
+** http://www.heise.de/developer/artikel/Microservices-im-Zusammenspiel-mit-Continuous-Delivery-Teil-1-die-Theorie-2376386.html?artikelseite=2
