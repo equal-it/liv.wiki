@@ -118,7 +118,8 @@ Ein Barcode-Scanner, welcher auf die Kamera des jeweiligen mobilen Endgerätes z
 Da davon auszugehen ist, das diese App zunehmend unterwegs und in zeitkritischen Situationen genutzt wird, liegt die oberste Priorität auf einer Oberfläche, die sich mit einem Blick erfassen lässt, als auch einfach zu bedienen ist. 
   
   
-_(**Programmieren der Anwendung**)_
+**Programmieren der Anwendung**  
+Vorbehaltlich der Ergebnisse der Analyse findet die Programmentwicklung in der Programmiersprache Java über das Plugin Codenname One in Eclipse statt.
 
   
 ## Meilensteinplanung  
