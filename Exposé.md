@@ -138,8 +138,8 @@ Vorbehaltlich der Ergebnisse der Analyse findet die Programmentwicklung in der P
 # Architektur
 
 LIV soll auf Basis einer Microservices-Architektur entwickelt werden.
-Diese ist gut skalierbar und erweiterbar, lässt sich in unabhängig voneinander arbeitenden Teams realisieren, ist agil umsetzbar, hat eine gute Testbarkeit, geringere Anforderungen an das Endgerät (Smartphone) und hat einen gut handhabbaren Entwicklungsaufwand, weil die Funktionalitäten isoliert entwickelt werden können.
-LIV soll zunächst mit Grundfunktionen ausgestattet werden, die bei Erfolg des Produkts um weitere Funktionen ergänzt werden sollen. Deshalb ist eine flexible und modular erweiterbare Grundstruktur unabdingbar. 
+Diese ist gut skalierbar und erweiterbar, lässt sich in unabhängig voneinander arbeitenden Teams realisieren, ist agil umsetzbar, hat eine gute Testbarkeit, geringere Anforderungen an das Endgerät (Smartphone) sowie einen gut handhabbaren Entwicklungsaufwand, da die Funktionalitäten isoliert entwickelt werden können.
+LIV soll zunächst mit Grundfunktionen ausgestattet werden, die bei Erfolg des Produkts um weitere Funktionen ergänzt werden sollen. Daher ist eine flexible und modular erweiterbare Grundstruktur unabdingbar. 
 
 ![LIV Architektur](http://equal-it.de/pictures/LIV_Architecture_Ver1.png)
 
