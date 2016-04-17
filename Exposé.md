@@ -90,13 +90,15 @@ Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den
 | grün       | Das Produkt enthält keinen der zuvor ausgewählten Inhaltsstoffe                            |
   
 ### Wunsch-Kriterien  
-
+  
+Nach erfolgter Projektfinanzierung und erfolgreicher Einführung sind weitere Module denkbar.
+  
 * Möglichkeit, nicht in der Datenbank enthaltene Lebensmittel in der/einer OpenSource-Datenbank auf Wiki-Prinzip zu ergänzen  
 * Produktinformationen  
  * Fair Trade
  * Herkunftsland
 * Nährwertangaben
-* Möglichkeit Fehler zu melden
+* Möglichkeit, Fehler zu melden
 
 
 ## Lösungsansätze  
