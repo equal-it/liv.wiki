@@ -49,7 +49,7 @@ Menschen, die aus verschiedenen Gründen bestimmte Inhaltsstoffe in Lebensmittel
 Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzerinnen und Nutzer auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. 
 
 
-### Anwendungsfälle / Grundfunktionen  
+### Grundfunktionen  
   
 **_Als_**    Nutzer/in mit Lebensmittelmittelunverträglichkeit  
 **_Möchte ich_**    ungewünschte Inhaltsstoffe via Filterbedingungen wie z.B. Laktose auswählen  
