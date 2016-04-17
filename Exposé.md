@@ -110,12 +110,14 @@ Darüber hinaus gibt es weitere Projekte, welche Produktzusammensetzungen in Dat
   
   
 **Barcode-Scanner**  
-Ein Barcode-Scanner welcher auf die Kamera des jeweiligen mobilen Endgerätes zugreift, wird in der App integriert und kann über die App gestartet werden.
+Ein Barcode-Scanner, welcher auf die Kamera des jeweiligen mobilen Endgerätes zugreift, wird in die App integriert und kann über diese gestartet werden.
 
 
   
-**Gestalten des GUI**  
-Wird mit dem Tool xy angestrebt , soll den Gestaltungsgrundsätzen entsprechen sowie  
+**GUI**  
+Es wird die 
+Da davon auszugehen ist, das diese App zunehmend unterwegs genutzt und in zeitkritischen Situationen genutzt wird, wird viel Wert auf eine einfach zu bedienende, sowie den Inhalt mit einem Blick zu erfassende Oberfläche gelegt.   
+soll den Gestaltungsgrundsätzen entsprechen sowie  
 ...... Usabilty...........  
   
 **Programmieren der Anwendung**  
