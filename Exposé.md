@@ -115,11 +115,11 @@ Ein Barcode-Scanner, welcher auf die Kamera des jeweiligen mobilen Endgerätes z
 
   
 **GUI**  
-Da davon auszugehen ist, das diese App zunehmend unterwegs und in zeitkritischen Situationen genutzt wird, liegt die oberste Priorität auf einer Oberfläche, die sich mit einem Blick erfassen lässt als auch einfach zu bedienen ist. 
+Da davon auszugehen ist, das diese App zunehmend unterwegs und in zeitkritischen Situationen genutzt wird, liegt die oberste Priorität auf einer Oberfläche, die sich mit einem Blick erfassen lässt, als auch einfach zu bedienen ist. 
   
-**Programmieren der Anwendung**  
-xyz
   
+_(**Programmieren der Anwendung**)_
+
   
 ## Meilensteinplanung  
   
