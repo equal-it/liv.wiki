@@ -46,7 +46,7 @@ Die zu erstellende App "LIV" soll dem Nutzer in Form einer Ampel darstellen, ob 
 
 Menschen, die aus verschiedenen Gründen bestimmte Inhaltsstoffe in Lebensmitteln nicht zu sich nehmen können oder möchten, müssen beim Einkauf im Supermarkt oft viel Zeit investieren, um die gewünschte Information aus der Liste der Inhaltsstoffe herauszusuchen. Hierbei soll LIV helfen.
 
-Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzerinnen und Nutzer auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. 
+Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit einem mobilen Endgerät gescannt werden. Über eine klare Ampel-Anzeige können Nutzer/innen auf einen Blick erkennen, ob das Produkt einen der zuvor angegebenen Inhaltsstoffe enthält. Lästiges Durchlesen der Inhaltsstoffliste entfällt. Bedingung ist, dass das Produkt in der mit der App verknüpften Datenbank mit den entsprechenden Daten hinterlegt ist. 
 
 
 ### Grundfunktionen  
@@ -67,7 +67,7 @@ Produkte, die mit einem (europäischen) Barcode (EAN) versehen sind, können mit
 ### Muss-Kriterien
 
 **Filter-Inhaltsstoffe**  
-Der Nutzer/ die Nutzerin erhält die Möglichkeit einen Filter für die von ihm/ ihr individuell zu überprüfenden Inhaltsstoffe auszuwählen. Die folgenden Filterkriterien kommen dafür in Frage: 
+Nutzer/innen enthalten die Möglichkeit einen Filter für die individuell zu überprüfenden Inhaltsstoffe zu setzen. Die folgenden Filterkriterien kommen dafür in Frage: 
 * **laktosefrei**
 * _glutenfrei_  
 * _bio_  
@@ -75,10 +75,10 @@ Der Nutzer/ die Nutzerin erhält die Möglichkeit einen Filter für die von ihm/
 * _vegetarisch_  
 * _diätisch_  
  
-Ziel dieses Projektes ist in erster Linie der Abgleich des Kriteriums **laktosefrei**. Alle weiteren werden bei freien Kapazitäten / kostenfreien Webservices hinzugefügt. 
+Ziel der ersten Umsetzung ist der Abgleich des Kriteriums **laktosefrei**. Alle weiteren Filter werden bei zugesicherter Projektfinanzierung ergänzt.
   
 **Barcode-Scanner**  
-Über die Kamera des Smartphones kann der Barcode des Lebensmittels gescannt werden.
+Über die Kamera des Smartphones wird der Barcode des Lebensmittels eingescannt und mit der Datenbank abgeglichen.
 
 **Ampelvisualisierung**  
 Ein Abgleich der Produktdaten über den gescannten Barcode des Produktes mit den zuvor definierten Filterkriterien hat als Ergebnis die folgende visualisierte Anzeige:
