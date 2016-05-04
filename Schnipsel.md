@@ -1,0 +1,1 @@
+Gedanken und "do-not-forgets" zur Dokumentation
